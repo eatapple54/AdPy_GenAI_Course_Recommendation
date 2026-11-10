@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "status": "section_candidates_ready",
+  "course_source": "local_catalog_only",
+  "catalog": "fordham_course.xlsx",
+  "embedding_model": "gemini",
+  "evaluation_model": "gemini-3.8-flash",
+  "top_k": 5,
+  "accepted_plan": {
+    "schema_version": 1,
+    "status": "accepted_outline_pending_catalog_retrieval",
+    "course_source": "local_catalog_only",
+    "profile": {
+      "goal": "Learn how to create agents",
+      "background": "I want to get better at my current field",
+      "skills": [
+        {
+          "name": "GenAI Agents",
+          "level": "intermediate"
+        }
+      ],
+      "learning_style": "mixed",
+      "major": "AI in business",
+      "experience_context": "advancing_current_field",
+      "weekly_time": "more_than_5",
+      "course_count": 3,
+      "template_direction": "",
+      "preferences": {
+        "difficulty_target": {
+          "beginner": 1,
+          "intermediate": 2
+        },
+        "difficulty_basis": "self_rated_relevant_skills",
+        "learning_style_target": {
+          "application": 2,
+          "theoretical": 1
+        },
+        "weekly_hours": {
+          "minimum": 5,
+          "maximum": null,
+          "minimum_inclusive": false,
+          "maximum_inclusive": false
+        },
+        "targets_are_preferences": true
+      }
+    },
+    "plan": {
+      "template": {
+        "template_id": "creating_genai_agents_business",
+        "title": "Building and Orchestrating AI Agents",
+        "goal": "Design, build, and deploy single- and multi-agent systems with tool integration and operational guardrails for business workflows.",
+        "goal_keywords": [
+          "AI agents",
+          "agentic workflows",
+          "tool calling",
+          "multi-agent orchestration",
+          "LLM automation"
+        ],
+        "prerequisites": [
+          "Intermediate understanding of Generative AI concepts",
+          "Working knowledge of Python and REST APIs"
+        ],
+        "sections": [
+          {
+            "section_id": "agent_architecture_and_tools",
+            "title": "Agent Architecture and Tool Integration",
+            "objective": "Implement autonomous agents equipped with reasoning patterns, stateful memory, and external function calling capabilities.",
+            "retrieval_query": "AI agent architecture function calling external tool integration reasoning planning python",
+            "preferred_difficulty": "INTERMEDIATE",
+            "learning_style": "hands_on"
+          },
+          {
+            "section_id": "multi_agent_orchestration",
+            "title": "Multi-Agent Systems and Collaboration",
+            "objective": "Orchestrate collaborative multi-agent teams with specialized roles to execute complex, multi-step business workflows.",
+            "retrieval_query": "Multi-agent systems orchestration CrewAI LangGraph collaborative agents workflow automation",
+            "preferred_difficulty": "INTERMEDIATE",
+            "learning_style": "mixed"
+          },
+          {
+            "section_id": "agent_evaluation_governance",
+            "title": "Agent Evaluation, Guardrails, and Governance",
+            "objective": "Implement reliability checks, human-in-the-loop oversight, and safety guardrails for autonomous agent deployments.",
+            "retrieval_query": "AI agent evaluation guardrails governance human in the loop monitoring reliability",
+            "preferred_difficulty": "INTERMEDIATE",
+            "learning_style": "conceptual"
+          }
+        ],
+        "source_urls": [
+          "https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai"
+        ]
+      },
+      "origin": "adapted",
+      "reason": "The learner's primary goal is to learn how to create agents, which aligns directly with the core subject and learning outcomes of the AI Agents and Workflow Automation template.",
+      "grounding_metadata": null
+    }
+  },
+  "sections": [
+    {
+      "section": {
+        "section_id": "agent_architecture_and_tools",
+        "title": "Agent Architecture and Tool Integration",
+        "objective": "Implement autonomous agents equipped with reasoning patterns, stateful memory, and external function calling capabilities.",
+        "retrieval_query": "AI agent architecture function calling external tool integration reasoning planning python",
+        "preferred_difficulty": "INTERMEDIATE",
+        "learning_style": "hands_on"
+      },
+      "query": "AI agent architecture function calling external tool integration reasoning planning python\nSection objective: Implement autonomous agents equipped with reasoning patterns, stateful memory, and external function calling capabilities.\nLearner goal: Learn how to create agents\nApplication context: AI in business",
+      "gap_reason": null,
+      "matches": [
+        {
+          "course": {
+            "course_id": "nkDDarPMEfCpBw53-hOn1w",
+            "course_name": "Design AI Agents with OpenAI AgentKit",
+            "evidence_text": "Course: Design AI Agents with OpenAI AgentKit\n\nDomain: Computer Science\n\nSub-domain: Software Development\n\nSkills: agentic systems, ai workflows, application deployment, application programming interface (api), artificial intelligence, chatgpt, context management, debugging, development environment, generative ai agents, large language modeling, llm application, model context protocol, openai, openai api, prompt engineering, python programming, tool calling, user interface (ui)\n\nDescription: This course explores how to design and build intelligent, reasoning-based AI agents using OpenAI tools, combining structured reasoning, function calling, memory, and communication to create dynamic, context-aware systems. Designed for developers and AI enthusiasts who want to go beyond prompt engineering, it demonstrates how modern agent frameworks like AgentKit and the Model Context Protocol (MCP) enable agents to reason, plan, and act autonomously using context, tools, and collaboration. Through guided lessons and hands-on demonstrations, you’ll learn to set up your development environment, integrate OpenAI’s APIs, and design reasoning-driven workflows that mimic human-like problem solving. You will explore how agents use planning, reflection, and self-correction, implement function calling and tool use, manage short- and long-term memory, and establish agent-to-agent communication for collaborative decision-making. The course culminates in building a fully functional reasoning agent system with a Streamlit-based UI, integrating prompts, memory, tools, and communication into one cohesive framework. By the end of this course, you will be able to: - Explain the anatomy of intelligent agents, including reasoning, memory, tools, and context. - Set up the OpenAI API, configure environment variables, and initialize AgentKit for agent development. - Design and implement structured reasoning workflows using prompts and reflection-based logic. - Integrate function calling and tool registration for agents to perform dynamic tasks autonomously. - Add short-term and contextual memory for improved continuity and understanding across sessions. - Build multi-agent communication systems using the Model Context Protocol (MCP). - Develop and deploy an interactive reasoning agent application using Streamlit. This course is ideal for software developers, data scientists, and AI practitioners who want to build autonomous, reasoning-powered applications using OpenAI’s ecosystem. A working knowledge of Python and basic familiarity with APIs or AI models will be helpful, but no prior experience with agent frameworks is required. Join us to master the next generation of AI development — and learn how to transform models into intelligent, context-aware agents that think, plan, and communicate like real collaborators!",
+            "similarity": 0.7209007143974304,
+            "difficulty": "INTERMEDIATE",
+            "hours": 8.529648074,
+            "course_url": "https://www.coursera.org/learn/design-ai-agents-openai-agentkit",
+            "provider": "Edureka"
+          },
+          "suitable": true,
+          "relevance": 0.95,
+          "skill_fit": "good",
+          "reason": "Directly aligns with the section objective by teaching structured reasoning workflows, short- and long-term memory management, and dynamic tool and function calling.",
+          "cautions": [
+            "Requires OpenAI API access which may incur usage fees."
+          ]
+        },
+        {
+          "course": {
+            "course_id": "DyfMa9gPEe-bwhITEGGo8Q",
+            "course_name": "AI Agents and Agentic AI with Python & Generative AI",
+            "evidence_text": "Course: AI Agents and Agentic AI with Python & Generative AI\n\nDomain: Data Science\n\nSub-domain: Machine Learning\n\nSkills: agentic systems, ai orchestration, ai workflows, application development, file management, generative ai agents, llm application, openai, prompt engineering, software documentation, tool calling\n\nDescription: AI Agents Are the Next Leap in Software. Learn to Build Them in Python. AI agents aren't passive tools. They think, act, and solve problems—without waiting for instructions. That's the future of software. And in this course, you'll learn how to build it. Frameworks come and go. Principles last. This course cuts through the noise to teach you how AI agents really work—using Python, the leading language for AI development. Forget tutorials on trendy APIs that'll be dead by next quarter. You'll learn to build AI agents from the ground up. No fluff. No shortcuts. Just the core architecture that powers intelligent systems—knowledge that stays useful no matter how fast the landscape shifts. In this course, you will: - Master Python-based agent architectural fundamentals - Understand the core GAME components (Goals, Actions, Memory, Environment) that make AI agents tick and how they work together in a cohesive Python system - Leverage Python's strengths for efficient agent development - Use Python's dynamic typing, decorators, and metaprogramming to create flexible, maintainable agent frameworks with minimal boilerplate code - Rapidly prototype and implement Python agents - Learn techniques to quickly design Python agent capabilities with prompt engineering before writing a single line of code, then efficiently translate your designs into working Python implementations - Connect Python AI agents to real-world systems - Build Python agents that can interact with file systems, APIs, and other external services - Create Python-powered tool-using AI assistants - Develop Python agents that can analyze files, manage data, and automate complex workflows by combining LLM reasoning with Python's extensive libraries and ecosystem - Build Python developer productivity agents - Create specialized Python agents that help you write code, generate tests, and produce documentation to accelerate your software development process Why Principles Matter More Than Frameworks The AI landscape is changing weekly, but the core principles of agent design remain constant. By understanding how to build agents from scratch, you'll gain: - Transferable knowledge that works across any LLM or AI technology Deep debugging skills because you'll understand what's happening at every level - Framework independence that frees you from dependency on third-party libraries and allows you to succeed with any of them - Future-proof expertise that will still be relevant when today's popular tools are long forgotten By the end of this course, you won't just know how to use AI agents—you'll know how to build them in Python, customize them, and deploy them to solve real business problems. This course will teach you these concepts using OpenAI's APIs, which require paid access, but the principles and techniques can be adapted to other LLMs.",
+            "similarity": 0.7200814485549927,
+            "difficulty": "BEGINNER",
+            "hours": 4.327147823,
+            "course_url": "https://www.coursera.org/learn/ai-agents-python",
+            "provider": "Vanderbilt University"
+          },
+          "suitable": true,
+          "relevance": 0.88,
+          "skill_fit": "good",
+          "reason": "Covers fundamental agent architecture components including Goals, Actions, Memory, and Environment, as well as tool integration with APIs and file systems.",
+          "cautions": [
+            "Requires paid access to OpenAI APIs."
+          ]
+        },
+        {
+          "course": {
+            "course_id": "v4fcY9poEe6dvQr_-rM6FQ",
+            "course_name": "Functions, Tools and Agents with LangChain",
+            "evidence_text": "Course: Functions, Tools and Agents with LangChain\n\nDomain: Computer Science\n\nSub-domain: Software Development\n\nSkills: application development, chatgpt, generative ai agents, langchain, llm application, prompt engineering, python programming, tool calling\n\nDescription: The landscape of LLMs and the libraries that support them has evolved rapidly in recent months. This course is designed to keep you ahead of these changes. You’ll explore new advancements like ChatGPT’s function calling capability, and build a conversational agent using a new syntax called LangChain Expression Language (LCEL) for tasks like tagging, extraction, tool selection, and routing. After taking this course, you’ll know how to: - Generate structured output, including function calls, using LLMs; - Use LCEL, which simplifies the customization of chains and agents, to build applications; - Apply function calling to tasks like tagging and data extraction; - Understand tool selection and routing using LangChain tools and LLM function calling – and much more. - Start applying these new capabilities to build and improve your applications today.",
+            "similarity": 0.7233585119247437,
+            "difficulty": "INTERMEDIATE",
+            "hours": 0.197952057,
+            "course_url": "https://www.coursera.org/learn/functions-tools-and-agents-with-langchain-project",
+            "provider": "DeepLearning.AI"
+          },
+          "suitable": true,
+          "relevance": 0.85,
+          "skill_fit": "good",
+          "reason": "Directly addresses external function calling, tool selection, and conversational agent creation using LangChain Expression Language.",
+          "cautions": [
+            "The documented course duration is extremely short (under one hour)."
+          ]
+        },
+        {
+          "course": {
+            "course_id": "f7mwmBE1EfC_-w572D3gsw",
+            "course_name": "Fundamentals of Building AI Agents",
+            "evidence_text": "Course: Fundamentals of Building AI Agents\n\nDomain: Computer Science\n\nSub-domain: Software Development\n\nSkills: agentic systems, ai workflows, application development, artificial intelligence and machine learning (ai/ml), generative ai agents, langchain, llm application, software development, tool calling\n\nDescription: Are you ready to build AI that thinks, acts, and gets things done? In this course, you’ll learn how to design agents that go beyond language generation to reason, take action, and tackle real-world tasks using tools and data. During the course, you'll explore the foundations of tool calling and chaining with LangChain. You’ll discover how to extend the capabilities of Large Language Models (LLMs) by connecting them with calculators, code, and external data sources. You'll learn how LLMs trigger tool use through LangChain Expression Language (LCEL) and look at manual tool calling for greater control and accuracy. Plus, you’ll explore built-in agents that can analyze data, create visualizations, and run SQL queries using natural language. To get the most from this course, we recommend that you have Python programming skills, a basic understanding of LangChain, and familiarity with core AI concepts. Whether you're building a chatbot or a smart assistant, if you’re looking to build the skills to create dynamic, intelligent, and goal-oriented AI systems, enroll today!",
+            "similarity": 0.7204806804656982,
+            "difficulty": "INTERMEDIATE",
+            "hours": 3.321471139,
+            "course_url": "https://www.coursera.org/learn/fundamentals-of-building-ai-agents",
+            "provider": "IBM"
+          },
+          "suitable": true,
+          "relevance": 0.85,
+          "skill_fit": "good",
+          "reason": "Provides practical instruction on tool calling, chaining, and integrating LLMs with external tools and data sources using LangChain.",
+          "cautions": [
+            "Assumes familiarity with Python and basic LangChain concepts."
+          ]
+        },
+        {
+          "course": {
+            "course_id": "grHerun8Ee-mrRK-FPQYAw",
+            "course_name": "AI Agents and Agentic AI Architecture in Python",
+            "evidence_text": "Course: AI Agents and Agentic AI Architecture in Python\n\nDomain: Data Science\n\nSub-domain: Machine Learning\n\nSkills: agentic systems, ai orchestration, ai security, ai workflows, business logic, coordination, document management, file i/o, generative ai agents, langchain, large language modeling, openai api, persona development, plan execution, prompt engineering, prompt patterns, transaction processing\n\nDescription: Master the Art of Building Intelligent Python Agents That Think, Reason, and Act Unlock the full potential of Python for creating autonomous AI agents that solve complex problems without constant human direction. In this comprehensive course on AI Agents and Agentic AI with Python & Generative AI, you'll learn how to architect sophisticated agent systems that leverage Python's robust ecosystem and industry-standard capabilities. This course takes you beyond the foundations covered in the AI Agents and Agentic AI with Python & Generative AI course to explore advanced patterns for building truly intelligent agents in Python. You'll delve into specialized techniques like self-prompting, expert personas, document-as-implementation, and multi-agent orchestration - all implemented with Python's powerful frameworks and libraries. What You'll Learn: - Self-Prompting Patterns in Python: Build agents that dynamically adopt different thinking modes to handle specialized tasks, transforming unstructured data into structured formats with clean Python implementations - Python-Based Expert Persona Systems: Implement consultation frameworks where agents can invoke domain experts for specialized knowledge while maintaining clean architecture - Document-as-Implementation: Use Python's powerful file handling to create systems where human-readable documents become executable business logic - Multi-Agent Collaboration with Python: Design sophisticated memory sharing and coordination mechanisms between specialized Python agents - Progress Tracking & Planning: Implement robust planning and reflection capabilities using Python's comprehensive tooling - Python Agent Safety & Trust Systems: Build transaction management and safety mechanisms that leverage Python's exception handling and security features By the end of this course, you'll be equipped to build complex, production-ready agent systems in Python that can reason across multiple domains, handle complex workflows, and safely interact with real-world systems. Whether you're building productivity tools, automating complex business processes, or creating intelligent assistants, you'll have the Python-specific knowledge to implement agentic AI solutions that provide genuine business value. This course will teach you these concepts using OpenAI's APIs, which require paid access, but the principles and techniques can be adapted to other LLMs.",
+            "similarity": 0.7200755476951599,
+            "difficulty": "BEGINNER",
+            "hours": 2.648607415,
+            "course_url": "https://www.coursera.org/learn/ai-agents-architecture-python",
+            "provider": "Vanderbilt University"
+          },
+          "suitable": true,
+          "relevance": 0.82,
+          "skill_fit": "good",
+          "reason": "Focuses on agent architecture patterns, reasoning mechanisms such as planning and reflection, and multi-agent memory sharing.",
+          "cautions": [
+            "Requires paid access to OpenAI APIs.",
+            "Builds directly on material from an introductory prerequisite course."
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "section": {
+        "section_id": "multi_agent_orchestration",
+        "title": "Multi-Agent Systems and Collaboration",
+        "objective": "Orchestrate collaborative multi-agent teams with specialized roles to execute complex, multi-step business workflows.",
+        "retrieval_query": "Multi-agent systems orchestration CrewAI LangGraph collaborative agents workflow automation",
+        "preferred_difficulty": "INTERMEDIATE",
+        "learning_style": "mixed"
+      },
+      "query": "Multi-agent systems orchestration CrewAI LangGraph collaborative agents workflow automation\nSection objective: Orchestrate collaborative multi-agent teams with specialized roles to execute complex, multi-step business workflows.\nLearner goal: Learn how to create agents\nApplication context: AI in business",
+      "gap_reason": null,
+      "matches": [
+        {
+          "course": {
+            "course_id": "T-gS6hOCEe-d6hIj26omoQ",
+            "course_name": "Multi AI Agent Systems with crewAI",
+            "evidence_text": "Course: Multi AI Agent Systems with crewAI\n\nDomain: Computer Science\n\nSub-domain: Software Development\n\nSkills: agentic systems, ai orchestration, ai workflows, artificial intelligence, business process automation, context management, crewai, generative ai agents, prompt engineering tools, tool calling\n\nDescription: Learn key principles of designing effective AI agents, and organizing a team of AI agents to perform complex, multi-step tasks. Apply these concepts to automate 6 common business processes. Learn from João Moura, founder and CEO of crewAI, and explore key components of multi-agent systems: 1. Role-playing: Assign specialized roles to agents 2. Memory: Provide agents with short-term, long-term, and shared memory 3. Tools: Assign pre-built and custom tools to each agent (e.g. for web search) 4. Focus: Break down the tasks, goals, and tools and assign to multiple AI agents for better performance 5. Guardrails: Effectively handle errors, hallucinations, and infinite loops 6. Cooperation: Perform tasks in series, in parallel, and hierarchically Throughout the course, you’ll work with crewAI, an open source library designed for building multi-agent systems. You’ll learn to build agent crews that execute common business processes, such as: 1. Tailor resumes and interview prep for job applications 2. Research, write and edit technical articles 3. Automate customer support inquiries 4. Conduct customer outreach campaigns 5. Plan and execute events 6. Perform financial analysis By the end of the course, you will have designed several multi-agent systems to assist you in common business processes, and also studied the key principles of AI agent systems.",
+            "similarity": 0.7709442377090454,
+            "difficulty": "BEGINNER",
+            "hours": 0.163076825,
+            "course_url": "https://www.coursera.org/learn/multi-ai-agent-systems-with-crewai",
+            "provider": "DeepLearning.AI"
+          },
+          "suitable": true,
+          "relevance": 0.95,
+          "skill_fit": "good",
+          "reason": "Explicitly covers assigning specialized roles to agents using CrewAI to automate complex multi-step business workflows.",
+          "cautions": [
+            "Very short estimated instructional duration (under an hour)."
+          ]
+        },
+        {
+          "course": {
+            "course_id": "4g41Jo2ZEfCX0Qr_xQICLQ",
+            "course_name": "Design, Develop, and Deploy Multi-Agent Systems with CrewAI",
+            "evidence_text": "Course: Design, Develop, and Deploy Multi-Agent Systems with CrewAI\n\nDomain: Computer Science\n\nSub-domain: Software Development\n\nSkills: agentic systems, agentic workflows, ai orchestration, artificial intelligence, artificial intelligence and machine learning (ai/ml), automation, code review, continuous monitoring, crewai, generative ai agents, integration testing, llm application, prompt engineering, scalability, system monitoring, tool calling, user feedback, workflow management\n\nDescription: Multi-agent systems let generative AI go beyond single tasks, enabling teams of agents that can plan, reason, and collaborate to solve complex problems. In this course, you’ll learn how to build multi-agent systems that automate complex, end-to-end workflows. You’ll create intelligent agent teams that plan, reason, and collaborate using tools, memory, and guardrails, and learn how to scale them for production. Across four modules, you’ll build practical applications including an automated code reviewer, a meeting co-pilot, and a deep researcher, each showcasing real-world design patterns for agent collaboration. You’ll monitor and debug agent performance using traces, evaluate behavior with LLM-as-a-Judge, and apply best practices for continuous improvement in production. By the end, you’ll be able to implement custom multi-agent systems that perform reliably, deliver measurable outcomes, and scale to thousands of users.",
+            "similarity": 0.7627910375595093,
+            "difficulty": "BEGINNER",
+            "hours": 17.74850314,
+            "course_url": "https://www.coursera.org/learn/design-develop-and-deploy-multi-agent-systems-with-crewai",
+            "provider": "DeepLearning.AI"
+          },
+          "suitable": true,
+          "relevance": 0.94,
+          "skill_fit": "good",
+          "reason": "Comprehensive training on building collaborative multi-agent teams using CrewAI for complex end-to-end automated workflows and deployment.",
+          "cautions": []
+        },
+        {
+          "course": {
+            "course_id": "9iXahRY8EfCwdwr_1g1Hsw",
+            "course_name": "Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI",
+            "evidence_text": "Course: Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI\n\nDomain: Computer Science\n\nSub-domain: Software Development\n\nSkills: agentic systems, agentic workflows, ai orchestration, ai workflows, application design, context management, generative ai agents, large language modeling, llm application, software design patterns, tool calling\n\nDescription: Learn to build intelligent, autonomous multi-agent systems using powerful frameworks that can plan, collaborate, and execute complex tasks. This course provides a structured approach to designing AI-powered systems using agentic design principles, orchestration strategies, and proven workflow patterns. You’ll explore popular frameworks such as LangGraph, CrewAI, BeeAI, and AG2 (formerly AutoGen), and learn how to select the right one for your needs. You’ll start with LangGraph, applying key design patterns such as sequential flows, routing, and parallelization to structure agent interactions. From there, you’ll move to CrewAI, where you’ll orchestrate agents, tasks, and tools, generate structured outputs using YAML and Pydantic, and extend capabilities with custom functions. Finally, you’ll explore BeeAI for orchestrating agents and workflows, and AG2 for creating multi-agent conversations and role-based collaboration. Through hands-on labs and real-world use cases, you will gain the skills needed to build scalable, maintainable, and efficient AI applications. Enroll today to gain cutting-edge agentic AI skills employers are looking for.",
+            "similarity": 0.7494651079177856,
+            "difficulty": "INTERMEDIATE",
+            "hours": 2.693723213,
+            "course_url": "https://www.coursera.org/learn/agentic-ai-with-langgraph-crewai-autogen-and-beeai",
+            "provider": "IBM"
+          },
+          "suitable": true,
+          "relevance": 0.92,
+          "skill_fit": "good",
+          "reason": "Covers multi-agent orchestration across leading frameworks including LangGraph, CrewAI, and AutoGen for complex collaborative task execution.",
+          "cautions": []
+        },
+        {
+          "course": {
+            "course_id": "mkmhEHmREe-cBRK_mZB3Bw",
+            "course_name": "Elevate Team Productivity with Crew AI",
+            "evidence_text": "Course: Elevate Team Productivity with Crew AI\n\nDomain: Business\n\nSub-domain: Leadership and Management\n\nSkills: agentic systems, agentic workflows, ai enablement, ai orchestration, ai product strategy, ai workflows, automation, business process automation, business workflow analysis, crewai, decision making, generative ai agents, llm application, performance improvement, process improvement, productivity software, solution design, workflow management\n\nDescription: In this course, you will discover how this innovative framework of Crew AI empowers you to create and manage multi-agent systems that supercharge productivity. Through engaging videos and hands-on demos, you'll master Crew AI's core concepts and practical applications, such as designing workflows and integrating AI tools. The reason why taking this course will be beneficial to you is you will be able to impact real-world projects with your learnings from this course. You will be able to implement AI agents in various business contexts, from streamlining project management to enhancing market research. You will be able to boost your team's efficiency using Crew AI in content creation, data analysis, and customer support. Ready to revolutionize your workflow with AI-powered automation? Let's dive in! This course is designed for founders, business managers, software developers, product managers, and project managers looking to automate tasks and boost team productivity. Regardless of your role, you'll learn to streamline operations and focus on strategic growth by mastering AI-driven solutions. Learners should have basic Python programming knowledge to follow along with the hands-on demos. This foundation will help you quickly grasp designing workflows, building AI agents, and solving business challenges using Crew AI. By the end of this course, you'll understand Crew AI's core concepts, design multi-agent systems, implement AI solutions in various contexts, and evaluate their impact on team productivity and decision-making. These skills will help optimize your team's workflow.",
+            "similarity": 0.7616182565689087,
+            "difficulty": "INTERMEDIATE",
+            "hours": 1.936032925,
+            "course_url": "https://www.coursera.org/learn/elevate-team-productivity-with-crew-ai",
+            "provider": "Coursera"
+          },
+          "suitable": true,
+          "relevance": 0.91,
+          "skill_fit": "good",
+          "reason": "Applies CrewAI multi-agent systems to business workflow analysis, productivity improvement, and real-world business context automation.",
+          "cautions": [
+            "Assumes basic Python skills for hands-on demos."
+          ]
+        },
+        {
+          "course": {
+            "course_id": "JLAN4LCnEfChExLXPTX4xw",
+            "course_name": "Building Multi-Agent Systems using LangGraph and Autogen",
+            "evidence_text": "Course: Building Multi-Agent Systems using LangGraph and Autogen\n\nDomain: Computer Science\n\nSub-domain: Software Development\n\nSkills: agentic workflows, ai orchestration, ai security, ai workflows\n\nDescription: This course introduces the essentials of multi-agent AI systems using LangGraph and Autogen, combining architectural understanding with hands-on development of intelligent, collaborative agents. Designed to give you both conceptual foundations and practical experience, it explores how agent-based systems are redefining automation, decision-making, and AI-powered problem-solving. Through guided lessons and coding demonstrations, you’ll learn how to construct multiple AI agents that communicate, plan, and execute tasks autonomously. You will work with LangGraph to structure agent workflows and use Autogen to enable dynamic interaction between agents. The course covers key topics such as agent communication, reasoning loops, task decomposition, and coordination for real-world applications like research, analysis, and workflow management. By the end of this course, you will be able to: • Understand the architecture, behavior, and lifecycle of multi-agent systems. • Build intelligent agents using LangGraph and Autogen for collaborative problem-solving. • Implement reasoning and communication strategies for effective task orchestration. • Evaluate and optimize multi-agent performance for scalability and reliability. This course is ideal for developers, data scientists, and AI practitioners who want to learn how to design and deploy intelligent multi-agent systems that can perform complex workflows autonomously. A basic understanding of Python programming and familiarity with machine learning or AI concepts will be helpful, but no prior experience with LangGraph or Autogen is required. Join us to explore the future of autonomous AI systems and learn how to build, coordinate, and optimize agents that think, collaborate, and act intelligently.",
+            "similarity": 0.7718161940574646,
+            "difficulty": "INTERMEDIATE",
+            "hours": null,
+            "course_url": "https://www.coursera.org/learn/building-multi-agent-systems-langgraph-autogen",
+            "provider": "Edureka"
+          },
+          "suitable": true,
+          "relevance": 0.88,
+          "skill_fit": "good",
+          "reason": "Focuses directly on architecting and orchestrating multi-agent systems using LangGraph and AutoGen, covering task decomposition and communication loops.",
+          "cautions": [
+            "Requires basic Python programming familiarity."
+          ]
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "section": {
+        "section_id": "agent_evaluation_governance",
+        "title": "Agent Evaluation, Guardrails, and Governance",
+        "objective": "Implement reliability checks, human-in-the-loop oversight, and safety guardrails for autonomous agent deployments.",
+        "retrieval_query": "AI agent evaluation guardrails governance human in the loop monitoring reliability",
+        "preferred_difficulty": "INTERMEDIATE",
+        "learning_style": "conceptual"
+      },
+      "query": "AI agent evaluation guardrails governance human in the loop monitoring reliability\nSection objective: Implement reliability checks, human-in-the-loop oversight, and safety guardrails for autonomous agent deployments.\nLearner goal: Learn how to create agents\nApplication context: AI in business",
+      "gap_reason": null,
+      "matches": [
+        {
+          "course": {
+            "course_id": "qLZICIIuEfCqDA6gG2SQ8w",
+            "course_name": "Building intelligent agent workflows",
+            "evidence_text": "Course: Building intelligent agent workflows\n\nDomain: Computer Science\n\nSub-domain: Design and Product\n\nSkills: agentic workflows, ai orchestration, ai security, ai workflows, api testing, business logic, context management, functional testing, health informatics, performance testing, system testing, test script development\n\nDescription: This course is designed for developers who have already built basic agents and are ready to create sophisticated, domain-specific AI solutions. You'll move from visual development to code, learning to build context-aware agents for sensitive domains like healthcare. By the end of this course, you will be able to: - Create a medical information agent with appropriate safety boundaries and disclaimers. - Transition from UI-based agents to programmatic development using Azure Functions. - Implement enterprise-grade automation and approval workflows with Logic Apps. - Configure advanced language understanding and conversation management. - Build comprehensive test suites for production AI systems, including compliance and security considerations.",
+            "similarity": 0.7122513651847839,
+            "difficulty": "INTERMEDIATE",
+            "hours": 5.303219697,
+            "course_url": "https://www.coursera.org/learn/microsoft-building-intelligent-agent-workflows",
+            "provider": "Microsoft"
+          },
+          "suitable": true,
+          "relevance": 0.88,
+          "skill_fit": "good",
+          "reason": "Directly supports the section objective by teaching how to establish safety boundaries, configure approval workflows for human oversight using Logic Apps, and build comprehensive test suites for compliance and security.",
+          "cautions": [
+            "Focuses on Microsoft ecosystem tools like Azure Functions and Logic Apps.",
+            "Uses healthcare domain examples, which may be narrower than general business use cases."
+          ]
+        },
+        {
+          "course": {
+            "course_id": "NlA55YG7EfCPfgr__lXpzQ",
+            "course_name": "Ethical Use of AI Agents and Agentic AI",
+            "evidence_text": "Course: Ethical Use of AI Agents and Agentic AI\n\nDomain: Data Science\n\nSub-domain: Machine Learning\n\nSkills: agentic systems, ai workflows, artificial intelligence, business ethics, case studies, data ethics, discussion facilitation, governance, predictive modeling, regulatory compliance, responsible ai\n\nDescription: This course is designed for anyone who wants to gain a deeper understanding about the importance of trust and responsibility in agentic AI and AI agents. The content is especially geared to those who are making business decisions based on AI agents and agentic AI and those who are designing and training such systems. 1. Distinguish between traditional AI agents and agentic AI systems in terms of scope, autonomy, and decision-making. 2. Apply six core ethical principles to real-world predictive modeling workflows and agentic system design. 3. Evaluate ethical considerations across five industry domains using structured scenario analysis. 4. Utilize practical tools—including documentation templates, ethics checklists, and governance prompts—to design trustworthy systems. 5. Understand emerging regulatory frameworks including the EU AI Act, U.S. federal and state regulations, and global AI governance resources. Who Should Attend: Data consumers, IT professionals, managers, analysts, data scientists, and anyone else who uses, designs, consumes information from, or makes decisions based on data and AI Prerequisites: 1. Responsible Innovation and Trustworthy AI",
+            "similarity": 0.7045996785163879,
+            "difficulty": "BEGINNER",
+            "hours": 0.972911367,
+            "course_url": "https://www.coursera.org/learn/ethics-of-ai-agents-and-agentic-ai",
+            "provider": "SAS"
+          },
+          "suitable": true,
+          "relevance": 0.82,
+          "skill_fit": "good",
+          "reason": "Directly addresses the governance and guardrail objectives through ethical principles, documentation templates, governance prompts, ethics checklists, and major regulatory frameworks like the EU AI Act.",
+          "cautions": [
+            "Emphasizes conceptual, ethical, and regulatory governance rather than programmatic coding of technical guardrails."
+          ]
+        },
+        {
+          "course": {
+            "course_id": "GNh1Pmw5EfCzFQ5PsF3Gsw",
+            "course_name": "GenAI Foundations and AI Agents Development",
+            "evidence_text": "Course: GenAI Foundations and AI Agents Development\n\nDomain: Data Science\n\nSub-domain: Machine Learning\n\nSkills: agentic systems, ai orchestration, application deployment, collaboration, crewai, data integration, generative ai, generative ai agents, job evaluation, llm application, logical reasoning, model deployment, prompt patterns, responsible ai, scalability, tool calling\n\nDescription: Ready to move beyond reactive AI systems to autonomous agents that think, plan, and execute complex tasks independently? Most AI implementations remain limited to simple question-and-answer interactions, missing the transformative potential of truly autonomous AI workers that can reason, collaborate, and solve problems without constant human guidance. This advanced course transforms you into an autonomous AI architect who builds intelligent agents that operate like digital team members. You'll master the complete agent development lifecycle using cutting-edge frameworks like CrewAI, implement sophisticated tool integration that enables agents to interact with real-world systems, and design multi-agent orchestration where specialized agents collaborate to solve complex problems. Through intensive hands-on development, you'll create customer support agents with advanced reasoning capabilities, implement agent safety frameworks for production deployment, and build coordination systems that manage multiple autonomous agents working together. This course is designed for AI/ML engineers building autonomous systems, software architects crafting agent-based frameworks, and product engineers seeking to implement intelligent automation. It also serves technical leaders exploring the potential of agentic AI to create scalable, context-aware solutions. Whether you're working on enterprise-grade agent systems or pioneering new intelligent workflows, this course provides a practical and robust foundation. Participants should have a solid foundation in generative AI concepts, prompt engineering, and retrieval-augmented generation (RAG) techniques. A strong command of Python programming is essential, along with familiarity with common AI/ML concepts and working with APIs. Learners should also possess a firm understanding of object-oriented programming principles and distributed systems to effectively engage with the course’s advanced technical content. By the end of this course, learners will be able to construct autonomous AI agents using the CrewAI framework with integrated tools and decision-making logic. They will implement advanced multi-agent systems with coordination protocols and delegated task handling, deploy customer support agents that integrate with knowledge bases and manage escalations, and apply agent safety strategies and testing protocols to ensure robust, production-ready deployment. Additionally, learners will gain hands-on experience through real-world projects that reinforce architectural design, coordination flows, and evaluation of agent behavior in complex environments.",
+            "similarity": 0.7072635889053345,
+            "difficulty": "INTERMEDIATE",
+            "hours": 1.538408593,
+            "course_url": "https://www.coursera.org/learn/genai-foundations-and-ai-agents-development",
+            "provider": "Starweaver"
+          },
+          "suitable": true,
+          "relevance": 0.65,
+          "skill_fit": "stretch",
+          "reason": "Addresses key elements of the objective by covering agent safety strategies, production testing protocols, escalation management for human oversight, and behavioral evaluation.",
+          "cautions": [
+            "Primary focus is general multi-agent orchestration and development with CrewAI rather than dedicated governance.",
+            "Prerequisites require strong Python, object-oriented programming, and distributed systems knowledge, which may be demanding for a business AI background."
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "course": {
+            "course_id": "UTAfhZtNEe-YGxLgAnnuGQ",
+            "course_name": "Implementation of GenAI Agents",
+            "evidence_text": "Course: Implementation of GenAI Agents\n\nDomain: Computer Science\n\nSub-domain: Software Development\n\nSkills: agentic systems, ai workflows, applied machine learning, artificial intelligence, design, development environment, generative ai agents, langchain, llm application, model evaluation, openai, performance tuning, scalability\n\nDescription: This course offers a fast-paced, hands-on introduction to the world of AI agents, perfect for aspiring AI architects and innovators. In just 75 minutes, you'll develop the skills to build AI agents that can understand, reason, and act in real-world scenarios. With a focus on efficiency and practical development, you'll dive straight into coding while gaining techniques that are scalable for future projects. This course is crafted for software developers, AI engineers, data scientists, and data and business analysts who are keen to implement AI in real-world scenarios. If you're interested in expanding your technical skills and gaining hands-on experience with AI agent development, this is the perfect starting point. Whether you're aiming to enhance existing applications, explore AI-powered solutions, or bring new ideas to life, this course equips you with essential skills for AI-driven innovation. This course is designed to be accessible to learners with a foundational understanding of Python programming and a general awareness of AI concepts; advanced AI expertise is not required. To participate fully, you’ll need a computer with a reliable internet connection, as the course involves hands-on coding exercises and interactive problem-solving. An openness to practical, step-by-step learning and real-world application is key, as this course emphasizes a mix of theory and immediate implementation. By the end of this course, learners will have the skills to apply core principles of AI agent architecture, enabling them to design and implement a basic agent system. You'll gain the capability to construct an efficient development environment for building and testing your AI agents, facilitating smooth workflows and testing processes. Additionally, you’ll develop a fully functional AI agent using frameworks like LangChain or AutoGen and learn to evaluate and optimize its performance through advanced feature integration, enhancing your agent’s effectiveness and adaptability in real-world applications.",
+            "similarity": 0.7052948474884033,
+            "difficulty": "INTERMEDIATE",
+            "hours": 3.084707617,
+            "course_url": "https://www.coursera.org/learn/implementation-of-genai-agents",
+            "provider": "Coursera"
+          },
+          "suitable": false,
+          "relevance": 0.35,
+          "skill_fit": "good",
+          "reason": "This 75-minute course is a rapid introduction to building basic agents using LangChain or AutoGen and does not cover safety guardrails, governance frameworks, or human-in-the-loop oversight.",
+          "cautions": [
+            "Lacks material on safety guardrails, governance, and oversight mechanisms."
+          ]
+        },
+        {
+          "course": {
+            "course_id": "C9l0hIOdEfCp-hKD3w1ByQ",
+            "course_name": "AI Agent Development Fundamentals",
+            "evidence_text": "Course: AI Agent Development Fundamentals\n\nDomain: Data Science\n\nSub-domain: Machine Learning\n\nSkills: not tagged\n\nDescription: The AI Agent Development Fundamentals course is designed for developers, engineers, and technical product builders who are new to Generative AI but already have intermediate machine learning knowledge, basic Python proficiency, and familiarity with development environments such as VS Code, and who want to engineer, customize, and deploy open generative AI solutions while avoiding vendor lock-in. The course introduces learners to the core design patterns and practical skills required to build autonomous AI agents. Learners begin by studying the architectural foundations of agent systems, including perception, reasoning, and action loops, as well as the differences between reactive, deliberative, and hybrid agent types. The course then focuses on building simple reactive agents, where learners apply structured prompting, decision-making frameworks, and natural language understanding to implement predictable and testable behaviors. In the final module, learners extend their agents with tool-use and memory management capabilities, using function-calling patterns, conversation history maintenance, and context window optimization. Practical exercises emphasize building agents with resilience through error handling and recovery strategies. By the end of the course, learners will have created functional agents capable of integrating tools, maintaining memory, and performing autonomous tasks.",
+            "similarity": 0.7047951221466064,
+            "difficulty": "INTERMEDIATE",
+            "hours": null,
+            "course_url": "https://www.coursera.org/learn/ai-agent-development-fundamentals",
+            "provider": "Coursera"
+          },
+          "suitable": false,
+          "relevance": 0.3,
+          "skill_fit": "good",
+          "reason": "Focuses on foundational agent architecture such as perception-reasoning-action loops, tool use, and memory management rather than safety guardrails, oversight, or governance.",
+          "cautions": [
+            "Does not cover evaluation frameworks, guardrails, or governance policies."
+          ]
+        }
+      ]
+    }
+  ],
+  "final_package_selected": false
+}

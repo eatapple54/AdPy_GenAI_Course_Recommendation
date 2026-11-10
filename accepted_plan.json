@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "status": "accepted_outline_pending_catalog_retrieval",
+  "course_source": "local_catalog_only",
+  "profile": {
+    "goal": "Learn how to create agents",
+    "background": "I want to get better at my current field",
+    "skills": [
+      {
+        "name": "GenAI Agents",
+        "level": "intermediate"
+      }
+    ],
+    "learning_style": "mixed",
+    "major": "AI in business",
+    "experience_context": "advancing_current_field",
+    "weekly_time": "more_than_5",
+    "course_count": 3,
+    "template_direction": "",
+    "preferences": {
+      "difficulty_target": {
+        "beginner": 1,
+        "intermediate": 2
+      },
+      "difficulty_basis": "self_rated_relevant_skills",
+      "learning_style_target": {
+        "application": 2,
+        "theoretical": 1
+      },
+      "weekly_hours": {
+        "minimum": 5,
+        "maximum": null,
+        "minimum_inclusive": false,
+        "maximum_inclusive": false
+      },
+      "targets_are_preferences": true
+    }
+  },
+  "plan": {
+    "template": {
+      "template_id": "creating_genai_agents_business",
+      "title": "Building and Orchestrating AI Agents",
+      "goal": "Design, build, and deploy single- and multi-agent systems with tool integration and operational guardrails for business workflows.",
+      "goal_keywords": [
+        "AI agents",
+        "agentic workflows",
+        "tool calling",
+        "multi-agent orchestration",
+        "LLM automation"
+      ],
+      "prerequisites": [
+        "Intermediate understanding of Generative AI concepts",
+        "Working knowledge of Python and REST APIs"
+      ],
+      "sections": [
+        {
+          "section_id": "agent_architecture_and_tools",
+          "title": "Agent Architecture and Tool Integration",
+          "objective": "Implement autonomous agents equipped with reasoning patterns, stateful memory, and external function calling capabilities.",
+          "retrieval_query": "AI agent architecture function calling external tool integration reasoning planning python",
+          "preferred_difficulty": "INTERMEDIATE",
+          "learning_style": "hands_on"
+        },
+        {
+          "section_id": "multi_agent_orchestration",
+          "title": "Multi-Agent Systems and Collaboration",
+          "objective": "Orchestrate collaborative multi-agent teams with specialized roles to execute complex, multi-step business workflows.",
+          "retrieval_query": "Multi-agent systems orchestration CrewAI LangGraph collaborative agents workflow automation",
+          "preferred_difficulty": "INTERMEDIATE",
+          "learning_style": "mixed"
+        },
+        {
+          "section_id": "agent_evaluation_governance",
+          "title": "Agent Evaluation, Guardrails, and Governance",
+          "objective": "Implement reliability checks, human-in-the-loop oversight, and safety guardrails for autonomous agent deployments.",
+          "retrieval_query": "AI agent evaluation guardrails governance human in the loop monitoring reliability",
+          "preferred_difficulty": "INTERMEDIATE",
+          "learning_style": "conceptual"
+        }
+      ],
+      "source_urls": [
+        "https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai"
+      ]
+    },
+    "origin": "adapted",
+    "reason": "The learner's primary goal is to learn how to create agents, which aligns directly with the core subject and learning outcomes of the AI Agents and Workflow Automation template.",
+    "grounding_metadata": null
+  },
+  "accepted_at": "2026-11-10T02:09:57.467956+00:00"
+}

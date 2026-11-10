@@ -8,7 +8,7 @@ authors = [
 ]
 requires-python = ">=3.10"
 dependencies = [
-    "dotenv>=0.9.9",
+    "python-dotenv>=1.0",
     "google-genai>=2.31.0",
     "numpy>=2.2.6",
     "openpyxl>=3.1.5",
@@ -17,9 +17,15 @@ dependencies = [
     "typer>=0.27.3",
 ]
 
+[project.optional-dependencies]
+local = ["sentence-transformers>=3.0"]
+
 [project.scripts]
 adpy-genai-course-recommendation = "adpy_genai_course_recommendation:main"
 
 [build-system]
 requires = ["uv_build>=0.13.1,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "scripts"

@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "status": "accepted_outline_pending_catalog_retrieval",
+  "course_source": "local_catalog_only",
+  "profile": {
+    "goal": "Create Agents",
+    "background": "I want to get better at my current field",
+    "skills": [
+      {
+        "name": "GenAI Agents",
+        "level": "intermediate"
+      }
+    ],
+    "learning_style": "mixed",
+    "major": "AI in busines",
+    "experience_context": "advancing_current_field",
+    "weekly_time": "more_than_5",
+    "course_count": 4,
+    "template_direction": "",
+    "preferences": {
+      "difficulty_target": {
+        "beginner": 1,
+        "intermediate": 3
+      },
+      "difficulty_basis": "self_rated_relevant_skills",
+      "learning_style_target": {
+        "application": 2,
+        "theoretical": 2
+      },
+      "weekly_hours": {
+        "minimum": 5,
+        "maximum": null,
+        "minimum_inclusive": false,
+        "maximum_inclusive": false
+      },
+      "targets_are_preferences": true
+    }
+  },
+  "plan": {
+    "template": {
+      "template_id": "genai_agents_automation",
+      "title": "AI Agents and Workflow Automation",
+      "goal": "Build tool-using AI agents and coordinate controlled workflows.",
+      "goal_keywords": [
+        "agent",
+        "agents",
+        "agentic",
+        "tools",
+        "multi-agent",
+        "automation"
+      ],
+      "prerequisites": [
+        "Basic Python programming.",
+        "Basic familiarity with LLM prompting and APIs."
+      ],
+      "sections": [
+        {
+          "section_id": "agents_foundations",
+          "title": "Agent Foundations",
+          "objective": "Understand agents, their components, and when to use them.",
+          "retrieval_query": "Fundamentals building AI agents agentic AI reasoning planning tools memory",
+          "preferred_difficulty": "BEGINNER",
+          "learning_style": "conceptual"
+        },
+        {
+          "section_id": "agents_tools",
+          "title": "Functions and Tools",
+          "objective": "Give an agent access to functions and external tools.",
+          "retrieval_query": "Functions tools agents LangChain LLM tool calling function calling practical",
+          "preferred_difficulty": "INTERMEDIATE",
+          "learning_style": "hands_on"
+        },
+        {
+          "section_id": "agents_coordination",
+          "title": "Multi-Agent Workflow Project",
+          "objective": "Coordinate agents with distinct roles in an applied workflow.",
+          "retrieval_query": "Build multi-agent systems CrewAI agent workflow orchestration practical project",
+          "preferred_difficulty": "INTERMEDIATE",
+          "learning_style": "hands_on"
+        },
+        {
+          "section_id": "agents_governance",
+          "title": "Agent Governance and Risk",
+          "objective": "Assess agent risks and design oversight for automated actions.",
+          "retrieval_query": "Agentic AI ethical governance risk human oversight agent guardrails responsible automation",
+          "preferred_difficulty": "INTERMEDIATE",
+          "learning_style": "mixed"
+        }
+      ],
+      "source_urls": [
+        "https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai"
+      ]
+    },
+    "origin": "existing",
+    "reason": "The learner's explicit goal is to create agents, which directly aligns with the core subject and learning outcomes of the AI Agents and Workflow Automation template.",
+    "grounding_metadata": null
+  },
+  "accepted_at": "2026-11-10T02:33:27.398841+00:00"
+}
