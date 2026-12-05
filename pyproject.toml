@@ -19,6 +19,7 @@ dependencies = [
 
 [project.optional-dependencies]
 local = ["sentence-transformers>=3.0"]
+web = ["gradio==6.33.0", "fastapi", "uvicorn"]
 
 [project.scripts]
 adpy-genai-course-recommendation = "adpy_genai_course_recommendation:main"

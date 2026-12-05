@@ -1,0 +1,168 @@
+body {
+    background: #faf6f7;
+}
+
+.gradio-container, .dark .gradio-container, .gradio-container.dark {
+    --maroon: #900028;
+    --ink: #291c20;
+    --wine: #67001e;
+    --line: #e9dbe0;
+    --body-background-fill: #faf6f7;
+    --background-fill-primary: #ffffff;
+    --background-fill-secondary: #fcf7f8;
+    --body-text-color: var(--ink);
+    --body-text-color-subdued: #615158;
+    --border-color-primary: var(--line);
+    --block-background-fill: #ffffff;
+    --block-border-color: var(--line);
+    --block-label-text-color: var(--ink);
+    --input-background-fill: #ffffff;
+    --input-background-fill-focus: #ffffff;
+    --input-border-color: var(--line);
+    --input-border-color-focus: var(--maroon);
+    --input-placeholder-color: #65545b;
+    --button-primary-background-fill: var(--maroon);
+    --button-primary-background-fill-hover: var(--wine);
+    --button-primary-border-color: var(--maroon);
+    --button-primary-text-color: #ffffff;
+    --button-secondary-background-fill: #ffffff;
+    --button-secondary-background-fill-hover: #fceef2;
+    --button-secondary-border-color: #dec8ce;
+    --button-secondary-text-color: var(--wine);
+    --link-text-color: var(--wine);
+    --link-text-color-hover: var(--maroon);
+    background: var(--body-background-fill) !important;
+    color: var(--ink);
+    color-scheme: light;
+    max-width: none !important;
+    padding: 0 !important;
+}
+
+.gradio-container .main.fillable {
+    padding: 0 !important;
+}
+
+#fordham-brand {
+    border: 0;
+    padding: 0;
+}
+
+.fordham-masthead {
+    background: var(--maroon);
+    border-bottom: 4px solid var(--wine);
+}
+
+.fordham-masthead > div {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 15px max(24px, 4vw);
+}
+
+.fordham-masthead img {
+    display: block;
+    width: 174px;
+    height: auto;
+    filter: brightness(0) invert(1);
+}
+
+#chat-shell {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 20px max(24px, 4vw) 24px;
+    gap: 14px;
+}
+
+#chat-heading {
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+
+#chat-title {
+    min-width: 0;
+    border: 0;
+    padding: 0;
+}
+
+#chat-title .html-container {
+    padding: 0;
+}
+
+#chat-title h1 {
+    font: 700 clamp(2rem, 4vw, 3rem)/1.12 Georgia, serif;
+    color: var(--wine);
+    margin: 0 0 6px;
+}
+
+#chat-title p {
+    color: #615158;
+    margin: 0;
+}
+
+#new-chat {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+#conversation {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 8px 28px #67001e0d;
+    --chatbot-assistant-bg: #f8edf0;
+    --chatbot-user-bg: var(--maroon);
+}
+
+#conversation .message.bot, #conversation .message.assistant {
+    background: #f8edf0;
+    border-color: #f0dfe5;
+    color: var(--ink);
+}
+
+#conversation .message.user {
+    background: #900028;
+    border-color: #900028;
+    color: #ffffff;
+}
+
+#conversation .message.user :is(p, li, a) {
+    color: #ffffff;
+}
+
+#conversation .message {
+    overflow-wrap: anywhere;
+}
+
+#conversation button[aria-label="Clear"] {
+    display: none;
+}
+
+#composer {
+    align-items: stretch;
+    flex-wrap: nowrap;
+    gap: 8px;
+}
+
+#composer textarea {
+    min-height: 46px;
+    border-radius: 12px;
+}
+
+#composer button {
+    align-self: flex-start;
+    min-height: 46px;
+    border-radius: 12px;
+}
+
+@media (max-width: 560px) {
+    .fordham-masthead > div { padding: 12px 16px; }
+    .fordham-masthead img { width: 145px; }
+    #chat-shell { padding: 12px 12px 24px; }
+    #chat-heading { align-items: flex-start; }
+    #chat-title h1 { font-size: 1.7rem; }
+    #chat-title p { font-size: 0.875rem; }
+    #conversation { height: clamp(270px, 48dvh, 420px) !important; }
+}

@@ -2,7 +2,7 @@
 
 Final project for **Advanced Python with AI**: recommend learning packages based on a learner's goals, experience, skills, preferences, and available time.
 
-The terminal workflow now supports a validated learner profile, AI template planning and review, per-section course retrieval, and comparison of complete packages. Recommended packages contain **3 to 5 distinct courses from the local catalog**. Retrieval displays the final verified package directly; intermediate candidate lists are hidden unless requested. Saved candidates can also be reused without repeating AI calls. Quality evaluation and a web interface remain future work.
+The project supports a validated learner profile, AI template planning and review, per-section course retrieval, and comparison of complete packages. Recommended packages contain **3 to 5 distinct courses from the local catalog**. Retrieval displays the final verified package directly. The terminal can also show intermediate candidates and reuse saved candidates without repeating AI calls. The Gradio interface supports the questionnaire, outline review, and verified recommendations.
 
 ## Quick start
 
@@ -28,6 +28,54 @@ On Windows, you can also use the project's Python directly after installation:
 
 **The questionnaire requires no API key, model download, or prepared course index.** It displays your profile and initial learning preferences; it does not select courses yet.
 
+## Run Gradio on Windows
+
+From the project root, run:
+
+```powershell
+.\scripts\run_gradio.ps1
+```
+
+If PowerShell blocks local scripts, run `powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\scripts\run_gradio.ps1` to set the policy for that process.
+
+Open `http://127.0.0.1:7860`. Supply `-Port 7861` to use another port. The launcher installs the locked `web` extra in `venv/`, separately from the CLI's `.venv/`. For live recommendations, use the project's existing `.env` or `env_vars.env` with `GEMINI_API_KEY` and `GEMINI_TEMPLATE_MODEL`. The generation model must support structured output and Google Search grounding. The bundled Gemini embedding index is reused.
+
+Tell the chatbot what you want to learn and answer its follow-up questions. Reply **accept** to find courses, or ask to change the goal, course count, or outline focus before accepting. **New chat** starts a fresh conversation. Drafts live in the current session and are cleared when the service restarts. The wordmark comes from the [Fordham University homepage](https://www.fordham.edu/).
+
+## Deploy Gradio
+
+The same `Dockerfile` serves both platforms. It includes the source course workbook and prebuilt Gemini index. Supply these settings through the hosting platform:
+
+| Setting | Value |
+| --- | --- |
+| `GEMINI_API_KEY` | Gemini API key |
+| `GEMINI_TEMPLATE_MODEL` | Gemini generation model with structured output and Google Search grounding |
+| `GRADIO_AUTH_USERNAME` | Username for the hosted app |
+| `GRADIO_AUTH_PASSWORD` | Password for the hosted app |
+
+The container requires both Gradio login settings because it listens on `0.0.0.0`. Its default port is `7860` and it honors the hosting platform's `PORT` when supplied. The unauthenticated `GET /healthz` returns HTTP 200 without making Gemini calls.
+
+### Render
+
+1. Connect the repository and branch containing these files as a new Blueprint in Render. The root `render.yaml` configures a Docker web service using the Free plan and `/healthz`.
+2. Enter the four settings when prompted, deploy, and open the service's `onrender.com` URL. Sign in with your Gradio username and password.
+
+See the [Render Blueprint reference](https://render.com/docs/blueprint-spec).
+
+### AWS ECS Express Mode
+
+1. Install Docker Desktop and AWS CLI v2, authenticate the CLI, and create a private ECR repository in the region where the service will run.
+2. Build and push the image from PowerShell. Use a fresh tag for each release.
+
+   ```powershell
+   powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\scripts\push_gradio_ecr.ps1 -Region us-east-1 -Repository fordham-course-recommender -Tag v1
+   ```
+
+3. In ECS **Express mode**, choose the image from ECR and select or create the task execution and infrastructure roles. In **Additional configurations**, set container port `7860`, health check path `/healthz`, and architecture `X86_64`. Set the minimum and maximum task count to `1` for Gradio's in-memory queue and session state.
+4. Add the four settings in the container configuration. Use AWS Secrets Manager references for `GEMINI_API_KEY` and `GRADIO_AUTH_PASSWORD` and grant the task execution role permission to read those secrets. Create the service, then use its Application URL and verify that `/healthz` returns HTTP 200.
+
+See the [ECS Express Mode console guide](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-first-run.html).
+
 ## Current capabilities
 
 | Component | Current behavior |
@@ -40,7 +88,7 @@ On Windows, you can also use the project's Python directly after installation:
 | Embedding search | Builds model-specific indexes and ranks individual courses |
 | Combined recommendation | Retrieves 5-10 candidates per section internally, selects and verifies a package, and shows the final result |
 | Final package selection | Compares complete combinations, rejects duplicates, and displays a package with explanations and pacing |
-| Web interface | Planned: reuse the profile and planning services behind a web form |
+| Web interface | Gradio chatbot for profile entry, outline approval, and verified course recommendations |
 
 ## Project structure
 
@@ -368,8 +416,8 @@ The JSON includes selected courses, the accepted profile/template, retrieval
 provenance, score components and weights, combination counts, cautions, and pacing.
 Successful command output also includes the verified source filename, its SHA-256
 hash, and verified course IDs. This checks membership in your current source file;
-it does not check live enrollment availability. The selection service is independent of terminal display and
-can be reused by a future web interface.
+it does not check live enrollment availability. The terminal and Gradio interfaces
+use the same package selection and verification services.
 
 ## Course catalog and preprocessing
 
@@ -470,18 +518,16 @@ The tests cover questionnaire validation, profile preferences, terminal profile 
 4. Check relevance, prerequisites, difficulty, learning style, and catalog coverage.
 5. Compare combinations, reject repeated courses, and penalize substantial content overlap.
 6. Display the chosen package, explanations, estimated hours, and weekly pacing in the terminal.
-7. Add a web interface that reuses the same profile, planning, and recommendation services.
 
 Steps 1-6 are connected in the questionnaire/planning/recommendation command, with
 optional candidate display and exports. A saved-candidate selector is also available.
-The next stage is to evaluate recommendations
-against representative learner profiles and refine scoring before building the web
-interface. Profile validation, planning, retrieval, and package selection are
-separate from terminal input/output so a future web interface can reuse them.
+Gradio also connects profile entry, outline review, and verified recommendations.
+The next stage is to evaluate recommendations against representative learner
+profiles and refine scoring.
 
 ## Current limitations
 
-- Ranking quality has not been evaluated against learner/reviewer judgments, and a web interface is not implemented.
+- Ranking quality has not been evaluated against learner/reviewer judgments.
 - Templates have initial catalog-title coverage checks. Runtime section assessment uses catalog evidence, but does not establish current enrollment availability or complete prerequisite coverage.
 - Learning-style labels and content-overlap scores are estimates from course text, not verified annotations or semantic redundancy measures.
 - Some courses lack average learning hours. Both catalog duration fields are preserved, and their meanings must be confirmed before choosing a fallback for pacing estimates.

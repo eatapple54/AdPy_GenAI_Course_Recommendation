@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: fordham-course-recommender
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_TEMPLATE_MODEL
+        sync: false
+      - key: GRADIO_AUTH_USERNAME
+        sync: false
+      - key: GRADIO_AUTH_PASSWORD
+        sync: false
