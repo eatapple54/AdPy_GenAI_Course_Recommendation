@@ -7,11 +7,13 @@ body {
     --ink: #291c20;
     --wine: #67001e;
     --line: #e9dbe0;
+    --muted: #615158;
+    --blush: #f8edf0;
     --body-background-fill: #faf6f7;
     --background-fill-primary: #ffffff;
     --background-fill-secondary: #fcf7f8;
     --body-text-color: var(--ink);
-    --body-text-color-subdued: #615158;
+    --body-text-color-subdued: var(--muted);
     --border-color-primary: var(--line);
     --block-background-fill: #ffffff;
     --block-border-color: var(--line);
@@ -39,72 +41,71 @@ body {
 }
 
 .gradio-container .main.fillable {
+    max-width: none !important;
     padding: 0 !important;
 }
 
-#fordham-brand {
+/* ---------- Compact masthead with the app title ---------- */
+
+#fordham-brand, #fordham-brand .html-container {
     border: 0;
     padding: 0;
 }
 
 .fordham-masthead {
     background: var(--maroon);
-    border-bottom: 4px solid var(--wine);
+    border-bottom: 3px solid var(--wine);
 }
 
 .fordham-masthead > div {
-    max-width: 1040px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 15px max(24px, 4vw);
+    padding: 10px max(20px, 3vw);
 }
 
 .fordham-masthead img {
     display: block;
-    width: 174px;
+    width: 132px;
     height: auto;
+    flex: none;
     filter: brightness(0) invert(1);
 }
 
-#chat-shell {
-    box-sizing: border-box;
-    width: 100%;
-    max-width: 1040px;
-    margin: 0 auto;
-    padding: 20px max(24px, 4vw) 24px;
-    gap: 14px;
+.app-divider {
+    width: 1px;
+    align-self: stretch;
+    background: #ffffff55;
 }
 
-#chat-heading {
-    align-items: center;
-    flex-wrap: nowrap;
-    justify-content: space-between;
-}
-
-#chat-title {
-    min-width: 0;
-    border: 0;
-    padding: 0;
-}
-
-#chat-title .html-container {
-    padding: 0;
-}
-
-#chat-title h1 {
-    font: 700 clamp(2rem, 4vw, 3rem)/1.12 Georgia, serif;
-    color: var(--wine);
-    margin: 0 0 6px;
-}
-
-#chat-title p {
-    color: #615158;
+.app-name h1 {
+    font: 700 1.35rem/1.15 Georgia, serif;
+    color: #ffffff;
     margin: 0;
 }
 
-#new-chat {
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    white-space: nowrap;
+.app-name p {
+    font-size: 0.85rem;
+    color: #ffffffcc;
+    margin: 2px 0 0;
+}
+
+/* ---------- Two-column workspace ---------- */
+
+#workspace {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 16px max(20px, 3vw) 20px;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+#chat-column {
+    gap: 10px;
 }
 
 #conversation {
@@ -112,19 +113,19 @@ body {
     border: 1px solid var(--line);
     border-radius: 16px;
     box-shadow: 0 8px 28px #67001e0d;
-    --chatbot-assistant-bg: #f8edf0;
+    --chatbot-assistant-bg: var(--blush);
     --chatbot-user-bg: var(--maroon);
 }
 
 #conversation .message.bot, #conversation .message.assistant {
-    background: #f8edf0;
+    background: var(--blush);
     border-color: #f0dfe5;
     color: var(--ink);
 }
 
 #conversation .message.user {
-    background: #900028;
-    border-color: #900028;
+    background: var(--maroon);
+    border-color: var(--maroon);
     color: #ffffff;
 }
 
@@ -136,9 +137,46 @@ body {
     overflow-wrap: anywhere;
 }
 
+#conversation .message h3 {
+    font-size: 1.05rem;
+    margin: 0 0 4px;
+    color: var(--wine);
+}
+
 #conversation button[aria-label="Clear"] {
     display: none;
 }
+
+/* ---------- Quick-reply buttons ---------- */
+
+#quick-replies {
+    flex-wrap: wrap;
+    gap: 8px;
+    min-height: 0;
+}
+
+#quick-replies:not(:has(.chip:not(.hidden))) {
+    display: none;
+}
+
+#quick-replies .chip {
+    flex: 0 0 auto;
+    width: auto;
+    padding: 6px 14px;
+    border: 1px solid #dec8ce;
+    border-radius: 999px;
+    background: #ffffff;
+    color: var(--wine);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+#quick-replies .chip:hover {
+    background: var(--blush);
+    border-color: var(--maroon);
+}
+
+/* ---------- Composer ---------- */
 
 #composer {
     align-items: stretch;
@@ -157,12 +195,324 @@ body {
     border-radius: 12px;
 }
 
-@media (max-width: 560px) {
-    .fordham-masthead > div { padding: 12px 16px; }
-    .fordham-masthead img { width: 145px; }
-    #chat-shell { padding: 12px 12px 24px; }
-    #chat-heading { align-items: flex-start; }
-    #chat-title h1 { font-size: 1.7rem; }
-    #chat-title p { font-size: 0.875rem; }
-    #conversation { height: clamp(270px, 48dvh, 420px) !important; }
+/* ---------- "Your plan" side panel ---------- */
+
+#plan-column {
+    gap: 10px;
+    position: sticky;
+    top: 16px;
 }
+
+#plan-heading {
+    align-items: center;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+
+#plan-title {
+    border: 0;
+    padding: 0;
+    min-width: 0;
+}
+
+#plan-title h2 {
+    font: 700 1.3rem/1.2 Georgia, serif;
+    color: var(--wine);
+    margin: 0;
+}
+
+#new-chat {
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+#plan-panel {
+    border: 0;
+    padding: 0;
+}
+
+.plan {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-height: calc(max(380px, calc(100dvh - 255px)) + 48px);
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.plan-card {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 14px 16px;
+}
+
+.plan-card > summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.plan-card > summary::-webkit-details-marker {
+    display: none;
+}
+
+.plan-card > summary .plan-card-head::after {
+    content: '▾';
+    color: var(--muted);
+    margin-left: 8px;
+}
+
+details.plan-card:not([open]) .plan-card-head {
+    margin-bottom: 0;
+}
+
+details.plan-card:not([open]) .plan-card-head::after {
+    content: '▸';
+}
+
+.plan-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.plan-card h3 {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0;
+}
+
+.badge {
+    margin-left: auto;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--wine);
+    background: var(--blush);
+    border-radius: 999px;
+    padding: 2px 8px;
+}
+
+.profile {
+    margin: 10px 0 0;
+    display: grid;
+    gap: 6px;
+}
+
+.profile-row {
+    display: grid;
+    grid-template-columns: 108px 1fr;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.profile-row dt {
+    color: var(--muted);
+}
+
+.profile-row dd {
+    margin: 0;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+}
+
+.profile-row.pending dd {
+    color: #b9a8ae;
+}
+
+.outline-title {
+    font-weight: 600;
+    margin: 0 0 6px;
+}
+
+.outline {
+    margin: 0;
+    padding-left: 20px;
+    display: grid;
+    gap: 6px;
+    font-size: 0.9rem;
+}
+
+.outline span {
+    display: block;
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.course-card {
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    gap: 10px;
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+}
+
+.course-card:first-of-type {
+    border-top: 0;
+    padding-top: 4px;
+}
+
+.course-num {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--maroon);
+    color: #ffffff;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.course-card h4 {
+    font-size: 0.98rem;
+    margin: 2px 0 2px;
+    color: var(--ink);
+}
+
+.course-meta {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin: 0 0 6px;
+}
+
+.course-reason {
+    font-size: 0.86rem;
+    margin: 0 0 6px;
+}
+
+.course-link {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--wine);
+}
+
+.pacing {
+    font-size: 0.86rem;
+    background: var(--blush);
+    border-radius: 10px;
+    padding: 8px 10px;
+    margin: 4px 0 0;
+}
+
+.notes {
+    margin-top: 8px;
+    font-size: 0.82rem;
+    color: var(--muted);
+}
+
+.notes summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.notes ul {
+    margin: 6px 0 0;
+    padding-left: 18px;
+}
+
+.panel-hint {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+    padding: 0 4px;
+}
+
+/* ---------- Small screens: stack the panel under the chat ---------- */
+
+@media (max-width: 760px) {
+    .fordham-masthead > div { padding: 10px 14px; gap: 12px; }
+    .fordham-masthead img { width: 110px; }
+    .app-name h1 { font-size: 1.1rem; }
+    .app-name p { display: none; }
+    #workspace { padding: 12px 12px 24px; }
+    #plan-column { position: static; }
+    #conversation { height: clamp(320px, 60dvh, 520px) !important; }
+    .plan { max-height: none; }
+}
+
+/* ---------- Bigger text ---------- */
+
+#conversation .message :is(p, li, span, strong, em, a, code) {
+    font-size: 17px;
+    line-height: 1.55;
+}
+
+#conversation .message h3 {
+    font-size: 19px;
+}
+
+#composer textarea {
+    font-size: 17px;
+}
+
+#quick-replies .chip {
+    font-size: 15px;
+}
+
+.profile-row, .outline, .course-reason, .pacing {
+    font-size: 15px;
+}
+
+.course-card h4 {
+    font-size: 17px;
+}
+
+.course-meta, .course-link, .notes, .outline span {
+    font-size: 14px;
+}
+
+.outline-title {
+    font-size: 16px;
+}
+
+/* ---------- Animated loading message ---------- */
+
+#conversation .loading {
+    display: inline-flex;
+    align-items: baseline;
+}
+
+#conversation .loading-icon {
+    display: inline-block;
+    margin-right: 8px;
+    animation: hourglass-flip 2s ease-in-out infinite;
+}
+
+#conversation .loading-dots span {
+    animation: loading-dot 1.4s infinite;
+    opacity: 0;
+}
+
+#conversation .loading-dots span:nth-child(2) { animation-delay: 0.2s; }
+#conversation .loading-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+#conversation .loading-note {
+    display: block;
+    margin-top: 2px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+@keyframes hourglass-flip {
+    0%, 70% { transform: rotate(0deg); }
+    100% { transform: rotate(180deg); }
+}
+
+@keyframes loading-dot {
+    0%, 20% { opacity: 0; }
+    40%, 100% { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #conversation .loading-icon, #conversation .loading-dots span {
+        animation: none;
+        opacity: 1;
+    }
+}
+
